@@ -1,0 +1,10 @@
+I:\Application\Windows Application\DirectX_9_DLL\dllmain.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\dllmain.obj
+I:\Application\Windows Application\DirectX_9_DLL\Drawing.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\Drawing.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_demo.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_demo.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_draw.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_draw.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_impl_dx9.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_impl_dx9.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_impl_win32.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_impl_win32.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_tables.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_tables.obj
+I:\Application\Windows Application\DirectX_9_DLL\ImGui\imgui_widgets.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\imgui_widgets.obj
+I:\Application\Windows Application\DirectX_9_DLL\UI.cpp;I:\Application\Windows Application\DirectX_9_DLL\DirectX_9_DLL\x64\Release\UI.obj

@@ -1,0 +1,5 @@
+﻿  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 1344 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  DirectX_9_DLL.vcxproj -> I:\Application\Windows Application\DirectX_9_DLL\x64\Release\DirectX_9_DLL.dll
